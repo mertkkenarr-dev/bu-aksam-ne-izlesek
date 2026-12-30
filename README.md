@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/mertkkenarr-dev/bu-aksam-ne-izlesek/actions/workflows/ci.yml/badge.svg)](https://github.com/mertkkenarr-dev/bu-aksam-ne-izlesek/actions/workflows/ci.yml)
 
+**[Open the site](https://mertkkenarr-dev.github.io/bu-aksam-ne-izlesek/)** (in Turkish)
+
 Picks tonight's film for one person or a couple. You light up a few films you love; the garden lights go out and three films land on the screen. The model runs in the browser, there is no server.
 
 ```mermaid

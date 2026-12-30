@@ -16,13 +16,20 @@ interface Ready {
   row: (id: number) => number;
 }
 
+let cards: Promise<Film[]> | null = null;
+/** The small file: enough to choose films from while the model is still on its way. */
+const filmCards = (): Promise<Film[]> =>
+  (cards ??= fetchFile('films.json')
+    .then(r => r.json())
+    .then(readFilms)
+    .catch((error: unknown) => {
+      cards = null;
+      throw error;
+    }));
+
 async function open(): Promise<Ready> {
-  const [cards, header, model] = await Promise.all([
-    fetchFile('films.json').then(r => r.json()),
-    fetchFile('model.json').then(r => r.json()),
-    fetchFile('model.bin').then(r => r.arrayBuffer()),
-  ]);
-  const data = assemble(readFilms(cards), header, model),
+  const [films, header, model] = await Promise.all([filmCards(), fetchFile('model.json').then(r => r.json()), fetchFile('model.bin').then(r => r.arrayBuffer())]);
+  const data = assemble(films, header, model),
     recommender = new Recommender(data, null);
   return {
     recommender,
@@ -44,7 +51,7 @@ const ready = (): Promise<Ready> =>
     throw error;
   }));
 
-/** Only filters need this file, so it is fetched after the films are on screen. */
+/** Only filters need this file, so it is fetched after the model. */
 const withCrowd = ({ recommender }: Ready): Promise<Crowd> =>
   (crowd ??= fetchFile('crowd.bin')
     .then(r => r.arrayBuffer())
@@ -57,11 +64,7 @@ const withCrowd = ({ recommender }: Ready): Promise<Crowd> =>
 const answers = ({ row }: Ready, people: Liking[]): Answers[] =>
   people.map(p => new Map([...p.loved.map(id => [row(id), 'loved'] as const), ...p.nope.map(id => [row(id), 'disliked'] as const)]));
 
-const handlers: { [K in keyof Calls]: (ask: Calls[K]['ask'], r: Ready) => Calls[K]['reply'] | Promise<Calls[K]['reply']> } = {
-  load: (_, r) => {
-    void withCrowd(r).catch((error: unknown) => console.warn('Filtre verisi sonra yeniden denenecek', error));
-    return r.films;
-  },
+const handlers: { [K in Exclude<keyof Calls, 'load'>]: (ask: Calls[K]['ask'], r: Ready) => Calls[K]['reply'] | Promise<Calls[K]['reply']> } = {
   near: ({ id }, { recommender, films, row }) => {
     const alike = recommender.model.similar(row(id));
     // People can only light up films they have seen, so fame counts next to closeness.
@@ -114,6 +117,13 @@ const handlers: { [K in keyof Calls]: (ask: Calls[K]['ask'], r: Ready) => Calls[
 self.onmessage = async ({ data }: MessageEvent<Request>) => {
   const send = (reply: Reply): void => self.postMessage(reply);
   try {
+    if (data.name === 'load') {
+      ready()
+        .then(withCrowd)
+        .catch((error: unknown) => console.warn('Model sonra yeniden denenecek', error));
+      send({ key: data.key, ok: true, reply: await filmCards() });
+      return;
+    }
     const handle = handlers[data.name] as (ask: Request['ask'], r: Ready) => unknown;
     send({ key: data.key, ok: true, reply: await handle(data.ask, await ready()) });
   } catch (error) {

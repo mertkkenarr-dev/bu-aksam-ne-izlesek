@@ -1,0 +1,206 @@
+[
+  {
+    "key": "twist",
+    "films": "sonu ters köşe yapan",
+    "says": null,
+    "plain": false
+  },
+  {
+    "key": "mind",
+    "films": "zihin yoran",
+    "says": "Bu da bitince üstüne konuşulacak bir film.",
+    "plain": false
+  },
+  {
+    "key": "nonlinear",
+    "films": "hikâyeyi düz sırayla anlatmayan",
+    "says": "Bu da parçaları size birleştiriyor.",
+    "plain": false
+  },
+  {
+    "key": "time",
+    "films": "zamanla oynayan",
+    "says": "Bu da zamanla oynuyor.",
+    "plain": false
+  },
+  {
+    "key": "dream",
+    "films": "rüya gibi, gerçeküstü",
+    "says": "Bu da rüya ile gerçeğin arasında.",
+    "plain": false
+  },
+  {
+    "key": "dark_laugh",
+    "films": "karanlık şeylere güldüren",
+    "says": "Bu da gülünmeyecek yerde güldürüyor.",
+    "plain": false
+  },
+  {
+    "key": "quirky",
+    "films": "tuhaf ama sevimli",
+    "says": "Bu da öyle: biraz tuhaf, çok sevimli.",
+    "plain": false
+  },
+  {
+    "key": "satire",
+    "films": "bir şeylerle ince ince dalga geçen",
+    "says": "Bu da kimseyi es geçmeden dalga geçiyor.",
+    "plain": false
+  },
+  {
+    "key": "world_broken",
+    "films": "düzeni bozulmuş dünyalarda geçen",
+    "says": "Bu da öyle bir dünyada geçiyor.",
+    "plain": false
+  },
+  {
+    "key": "machine",
+    "films": "insanla makineyi karşı karşıya getiren",
+    "says": "Bunda da makineler işin içinde.",
+    "plain": false
+  },
+  {
+    "key": "space",
+    "films": "uzayda geçen",
+    "says": "Bu da sizi uzaya götürüyor.",
+    "plain": true
+  },
+  {
+    "key": "hero",
+    "films": "süper kahramanlı",
+    "says": "Bunda da bir kahraman var.",
+    "plain": true
+  },
+  {
+    "key": "true",
+    "films": "gerçek hikâyelerden çıkan",
+    "says": "Bu da gerçekten yaşanmış bir hikâyeden.",
+    "plain": false
+  },
+  {
+    "key": "growing",
+    "films": "büyümeyi anlatan",
+    "says": "Bu da bir büyüme hikâyesi.",
+    "plain": false
+  },
+  {
+    "key": "friends",
+    "films": "dostluğu merkeze koyan",
+    "says": "Bunun da kalbinde bir dostluk var.",
+    "plain": false
+  },
+  {
+    "key": "revenge",
+    "films": "intikam peşindeki insanları anlatan",
+    "says": "Bunda da kapanmamış bir hesap var.",
+    "plain": false
+  },
+  {
+    "key": "heist",
+    "films": "kusursuz soygun planları olan",
+    "says": "Bunda da bir soygun planı var.",
+    "plain": false
+  },
+  {
+    "key": "mob",
+    "films": "suç dünyasının içinden anlatılan",
+    "says": "Bu da o dünyanın içinden.",
+    "plain": true
+  },
+  {
+    "key": "killer",
+    "films": "bir katilin izini süren",
+    "says": "Bunda da bir katilin izi var.",
+    "plain": false
+  },
+  {
+    "key": "spy",
+    "films": "casuslarla dolu",
+    "says": "Bunda da kimin kime çalıştığı belli değil.",
+    "plain": false
+  },
+  {
+    "key": "alone",
+    "films": "yalnızlığı anlatan",
+    "says": "Bunun da merkezinde yalnız biri var.",
+    "plain": false
+  },
+  {
+    "key": "bittersweet",
+    "films": "hem gülümsetip hem burkan",
+    "says": "Bu da ikisini birden yapıyor.",
+    "plain": false
+  },
+  {
+    "key": "warm",
+    "films": "insanın içini ısıtan",
+    "says": "Bu da içinizi ısıtacak türden.",
+    "plain": false
+  },
+  {
+    "key": "atmosphere",
+    "films": "havası hikâyesinden önce gelen",
+    "says": "Bunun da havası ilk dakikadan içine alıyor.",
+    "plain": false
+  },
+  {
+    "key": "eye",
+    "films": "her karesi tablo gibi duran",
+    "says": "Bunu da büyük ekranda izleyin.",
+    "plain": false
+  },
+  {
+    "key": "survive",
+    "films": "hayatta kalma mücadelesi anlatan",
+    "says": "Bunda da mesele hayatta kalmak.",
+    "plain": false
+  },
+  {
+    "key": "magic",
+    "films": "içinde sihir olan",
+    "says": "Bunda da biraz sihir var.",
+    "plain": false
+  },
+  {
+    "key": "creepy",
+    "films": "ürpertip ekrana bakmayı zorlaştıran",
+    "says": "Bu da ışıkları açık bırakacak türden.",
+    "plain": false
+  },
+  {
+    "key": "epic",
+    "films": "destan gibi büyük",
+    "says": "Bu da büyük bir hikâye.",
+    "plain": false
+  },
+  {
+    "key": "witty",
+    "films": "lafı gediğine koyan",
+    "says": "Bunda da diyaloglar keyifli.",
+    "plain": false
+  },
+  {
+    "key": "fight",
+    "films": "dövüş sahneleriyle akılda kalan",
+    "says": "Bunda da iyi dövüşülüyor.",
+    "plain": true
+  },
+  {
+    "key": "war",
+    "films": "savaşın ortasında geçen",
+    "says": "Bu da savaşın ortasında geçiyor.",
+    "plain": true
+  },
+  {
+    "key": "court",
+    "films": "mahkeme ve adalet peşinde koşan",
+    "says": "Bunda da adalet kolay gelmiyor.",
+    "plain": false
+  },
+  {
+    "key": "music",
+    "films": "müziği başrole koyan",
+    "says": "Bunun da müzikleri aklınızda kalacak.",
+    "plain": false
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "name": "bu-aksam-ne-izlesek",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src && prettier --check src",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/familjen-grotesk": "6.0.1",
+    "@fontsource/anton": "6.0.1",
+    "@fontsource/bagel-fat-one": "6.0.1",
+    "@fontsource/baloo-2": "6.0.1",
+    "@fontsource/big-shoulders-display": "6.0.1",
+    "@fontsource/cormorant": "6.0.1",
+    "@fontsource/jolly-lodger": "6.0.0",
+    "@fontsource/limelight": "6.0.0",
+    "@fontsource/newsreader": "6.0.2",
+    "@fontsource/oxanium": "6.0.0",
+    "@fontsource/racing-sans-one": "6.0.0",
+    "@fontsource/rye": "6.0.0",
+    "@fontsource/sansita-swashed": "6.0.1",
+    "@radix-ui/react-dialog": "1.3.8",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.79.0",
+    "vite": "8.3.4",
+    "vitest": "5.1.2"
+  }
+}

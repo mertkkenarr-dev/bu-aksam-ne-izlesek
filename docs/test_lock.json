@@ -1,0 +1,28 @@
+{
+  "locked_on": "2026-12-29",
+  "settings": {
+    "seed": 20261229,
+    "min_film_ratings": 20,
+    "new_film_share": 0.1,
+    "max_answers": 20,
+    "min_hidden": 10,
+    "min_hidden_new": 5,
+    "pairs": 20000,
+    "pairs_new": 5000,
+    "max_pairs_per_user": 5
+  },
+  "files": {
+    "films.parquet": "887de88e96b23ea7eba30b4a307e1ef0dd0400bd22590fdf767b3d56c97d5c8e",
+    "test_answers.parquet": "e0ae848f591045a3a9c4dc0150b98bb58cfb52d520e53ab6a5cd0eaf7b44a720",
+    "test_pairs.parquet": "96f50b7676de9b5a9b397baba40afccfa6bc43885a64422f605821222c3baefe",
+    "test_pairs_new.parquet": "c01d5a64b25c7f793e669bf608eee5dc5dfb0ce03c6a81456414c77efa7d78b6",
+    "test_solo.parquet": "65b234619f8d45f5ba6fdd0bd75aefc5809bcf2fc433f29abe7baafd7959cd32",
+    "test_solo_new.parquet": "2d85a6dea2b83cb2b1726b404042e6d5af9e0d46f1845e22ca9e3ff4993cc3fa",
+    "train.parquet": "13eec51a17660aeca3a6f030a91a222ef4971216889bba8275a02784b4d8ddb4",
+    "tune_answers.parquet": "b0eda24a543c6d0c011696e34903e16e42df1e0d149ef79396fdd8b6711c4089",
+    "tune_pairs.parquet": "302bcf2e2ea31bb039ba64fbe205945990c672e76bd9cb238df8f974affdc61f",
+    "tune_pairs_new.parquet": "d946589c4893910a4b95de278a67334a802ac21f67804323acf49b84538a9c6d",
+    "tune_solo.parquet": "95464940c8107c683f72dd27e89bbf1df23caa3c9ece1e9dea0160092459fdd6",
+    "tune_solo_new.parquet": "aa957dbb0b0d646638e8e8d20d94129eaca9b2a062bb3d81fec5b92b68d064af"
+  }
+}

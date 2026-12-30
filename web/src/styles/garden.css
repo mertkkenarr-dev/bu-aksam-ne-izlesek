@@ -1,0 +1,254 @@
+.garden {
+  position: relative;
+  min-height: 100dvh;
+  isolation: isolate;
+}
+/* A whitewashed garden wall at night: colour from the paint, relief from real noise. */
+.garden::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--plaster-grain), radial-gradient(120% 70% at 50% 0%, var(--plaster), var(--night) 78%);
+  background-blend-mode: soft-light;
+  transition: filter 900ms;
+}
+.page {
+  width: min(100%, 960px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 8px 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+.action {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  margin: auto -20px 0;
+  padding: 16px 20px max(16px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 24px;
+  background: var(--night);
+  box-shadow: 0 0 0 100vmax var(--night);
+  clip-path: inset(0 -100vmax -8px);
+}
+.action .button {
+  flex: 1 1 240px;
+  max-width: 360px;
+}
+.left {
+  flex: 1 1 240px;
+}
+
+/* The cloth throws its light back on the wall. */
+.perde {
+  position: relative;
+  padding: 0 12px;
+  margin-bottom: 40px;
+}
+.perde-tall {
+  background: radial-gradient(closest-side, oklch(0.8 0.06 180 / 0.55), transparent) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 0 48px oklch(0.75 0.07 185 / 0.5));
+}
+.perde::before,
+.perde::after {
+  content: '';
+  position: absolute;
+  top: -8px;
+  bottom: -40px;
+  width: 6px;
+  background: var(--ink);
+}
+.perde::before {
+  left: 4px;
+}
+.perde::after {
+  right: 4px;
+}
+.perde-cloth {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  padding: 40px clamp(20px, 6vw, 64px);
+  color: var(--ink);
+  background: var(--cloth-grain), radial-gradient(90% 100% at 50% 40%, oklch(0.975 0.01 160), oklch(0.88 0.03 178));
+  clip-path: polygon(0 1%, 34% 0, 71% 0.8%, 100% 0, 99.6% 48%, 100% 99%, 62% 100%, 28% 99.2%, 0.3% 100%, 0.5% 52%);
+}
+.perde-tall .perde-cloth {
+  min-height: min(46dvh, 480px);
+}
+.perde .fine {
+  color: var(--ink);
+}
+.perde p {
+  max-width: 46ch;
+}
+.says {
+  font-size: clamp(1.25rem, 4.6vw, 1.625rem);
+  line-height: 1.35;
+  font-weight: 600;
+  text-wrap: pretty;
+}
+
+.bulbs {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+.cable {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.socket {
+  fill: var(--ink);
+}
+.glass {
+  fill: var(--plaster-high);
+  stroke: var(--lime-soft);
+  stroke-width: 1;
+}
+.bulb-lit .glass {
+  fill: var(--light);
+  stroke: none;
+  filter: drop-shadow(0 0 8px var(--light));
+  animation: strike 480ms steps(1) both;
+}
+@keyframes strike {
+  0%,
+  30% {
+    opacity: 0.3;
+  }
+  15%,
+  45% {
+    opacity: 1;
+  }
+  55% {
+    opacity: 0.5;
+  }
+  65%,
+  100% {
+    opacity: 1;
+  }
+}
+
+.chair {
+  width: 88px;
+  height: auto;
+}
+.chair-post,
+.chair-leg {
+  fill: none;
+  stroke: color-mix(in oklab, var(--light) 58%, var(--ink));
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.chair-leg {
+  stroke-width: 5;
+}
+.chair-slat {
+  fill: var(--light);
+}
+.chairs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.dialog-shade {
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+  background: oklch(0.2 0.04 200 / 0.8);
+}
+.dialog {
+  position: fixed;
+  z-index: 10;
+  inset: auto 0 0;
+  margin: 0 auto;
+  width: min(100%, 640px);
+  max-height: 88dvh;
+  overflow: auto;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--lime);
+  color: var(--ink);
+}
+.dialog .fine {
+  color: var(--ink);
+}
+.dialog-title {
+  font: 700 2rem/1.1 var(--display);
+}
+@media (min-width: 720px) {
+  .dialog {
+    inset: 8dvh 0 auto;
+    padding: 48px;
+  }
+  .page {
+    padding-inline: 32px;
+  }
+  .action {
+    margin-inline: -32px;
+    padding-inline: 32px;
+  }
+}
+.dialog h3 {
+  margin: 16px 0 0;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+.dialog ol,
+.dialog ul {
+  margin: 0;
+  padding-left: 24px;
+  display: grid;
+  gap: 8px;
+}
+.dialog ul {
+  list-style: disc;
+}
+.dialog table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.dialog th,
+.dialog td {
+  padding: 8px 12px 8px 0;
+  text-align: left;
+  vertical-align: bottom;
+  border-bottom: 2px solid color-mix(in oklch, currentcolor 30%, transparent);
+}
+.dialog thead th {
+  font-size: 0.9375rem;
+  line-height: 1.25;
+}
+.dialog small {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.dialog td {
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+.dialog .ours {
+  font-size: 2.5rem;
+  line-height: 1;
+  font-weight: 700;
+}

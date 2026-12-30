@@ -1,0 +1,53 @@
+.font-bagel {
+  font-family: 'Bagel Fat One', 'Baloo 2', sans-serif;
+}
+.font-newsreader {
+  font-family: 'Newsreader', serif;
+  font-weight: 700;
+}
+.font-cormorant {
+  font-family: 'Cormorant', serif;
+  font-weight: 600;
+  font-style: italic;
+  --grow: 1.16;
+}
+.font-anton {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.font-racing {
+  font-family: 'Racing Sans One', sans-serif;
+  font-weight: 400;
+}
+.font-oxanium {
+  font-family: 'Oxanium', sans-serif;
+  font-weight: 700;
+}
+.font-shoulders {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  --grow: 1.14;
+}
+.font-jolly {
+  font-family: 'Jolly Lodger', 'Limelight', serif;
+  font-weight: 400;
+  --grow: 1.34;
+}
+.font-sansita {
+  font-family: 'Sansita Swashed', serif;
+  font-weight: 700;
+}
+.font-limelight {
+  font-family: 'Limelight', serif;
+  font-weight: 400;
+}
+.font-baloo {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+}
+.font-rye {
+  font-family: 'Rye', 'Limelight', serif;
+  font-weight: 400;
+  --grow: 0.92;
+}

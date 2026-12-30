@@ -1,0 +1,193 @@
+/* The only orchestrated moment of the site. Everything else moves only when touched. */
+.garden[data-step='reveal']::before {
+  filter: brightness(0.5);
+}
+.premiere {
+  position: relative;
+}
+/* The longest word decides the size, so the name fills its place without breaking. */
+.triple-film,
+.chosen {
+  container-type: inline-size;
+}
+.feature {
+  margin-bottom: 8px;
+  line-height: 1;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  font-size: calc(clamp(1.75rem, 185cqi / var(--letters), var(--most)) * var(--wide, 1));
+}
+.feature.font-rye,
+.feature.font-limelight,
+.feature.font-oxanium {
+  --wide: 0.78;
+}
+.chosen .feature {
+  margin: 16px 0;
+  font-size: calc(clamp(2rem, 185cqi / var(--letters), 2 * var(--most)) * var(--wide, 1));
+}
+.triple {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 40px;
+}
+.triple[aria-busy='true'] {
+  opacity: 0.5;
+}
+.triple-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  margin-top: 12px;
+}
+.perde .link {
+  color: var(--ink);
+}
+.button-ink {
+  background: var(--ink);
+  color: var(--lime);
+  min-height: 48px;
+  padding: 8px 20px;
+  font-size: 1rem;
+}
+.because {
+  margin-top: 8px;
+  font-weight: 700;
+}
+.triple .fine {
+  margin-top: 8px;
+}
+.feature-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 24px;
+}
+.home {
+  align-self: center;
+  padding-bottom: 24px;
+}
+@media (min-width: 720px) {
+  .garden[data-step='reveal'] .page {
+    width: min(100%, 1200px);
+  }
+  .triple-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .triple-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.beam {
+  position: absolute;
+  z-index: 2;
+  inset: 0 -20px -220px;
+  pointer-events: none;
+  background: linear-gradient(to top, oklch(0.95 0.06 90 / 0.5), oklch(0.95 0.03 120 / 0.06) 80%);
+  clip-path: polygon(3% 0, 97% 0, 52% 100%, 48% 100%);
+  mix-blend-mode: screen;
+  animation: beam 4200ms ease-out both;
+}
+.premiere .perde-cloth {
+  animation: cloth 1500ms linear both;
+}
+.cue-1,
+.cue-2,
+.cue-3,
+.cue-4 {
+  animation: project 700ms steps(6) both;
+}
+.cue-1 {
+  animation-delay: 1500ms;
+}
+.cue-2 {
+  animation-delay: 4200ms;
+}
+.cue-3 {
+  animation-delay: 4900ms;
+}
+.cue-4 {
+  animation-delay: 5600ms;
+}
+.premiere-quick .beam {
+  display: none;
+}
+.premiere-quick .perde-cloth,
+.premiere-quick .cue-1,
+.premiere-quick .cue-2,
+.premiere-quick .cue-3,
+.premiere-quick .cue-4 {
+  animation: none;
+}
+@keyframes cloth {
+  0%,
+  45% {
+    filter: brightness(0.35);
+  }
+  50% {
+    filter: brightness(1.05);
+  }
+  56% {
+    filter: brightness(0.6);
+  }
+  62%,
+  100% {
+    filter: none;
+  }
+}
+@keyframes project {
+  0% {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  40% {
+    opacity: 0.8;
+    filter: blur(3px);
+  }
+  60% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    filter: none;
+  }
+}
+@keyframes beam {
+  0%,
+  15% {
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  21% {
+    opacity: 0.3;
+  }
+  25%,
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.chairs-hall {
+  margin-top: 32px;
+  gap: 20px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+  .beam {
+    display: none;
+  }
+}
